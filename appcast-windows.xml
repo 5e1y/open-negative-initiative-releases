@@ -3,6 +3,26 @@
     <channel>
         <title>Open Negative Initiative for Windows</title>
         <item>
+            <title>1.6.0</title>
+            <pubDate>Sat, 14 Nov 2026 01:59:20 +0100</pubDate>
+            <link>https://github.com/5e1y/open-negative-initiative-releases</link>
+            <sparkle:version>11252</sparkle:version>
+            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+            <description><![CDATA[<p><strong>ONI 1.6, the calm and clean update.</strong></p>
+
+<ul>
+<li><strong>Every key says what it does</strong>: the bar's keys show their name under their glyph, and a tool at work wears a coloured tab, the canvas a frame of the same colour.</li>
+<li><strong>Your favourites at hand</strong>: the column opens on the folders you starred, then your computer; hover a folder or a roll and click its star.</li>
+<li><strong>Less distraction, your scans first</strong>: thinner rails and smaller knobs stay faint until your hand comes onto their block; a block's reset shows only once something moved.</li>
+<li><strong>Type the exact value</strong>: hover a slider's value, click its figure, type, Return; − and + step it.</li>
+<li><strong>Automatic De-dust</strong>: DETECT rings every speck of dust in one press, REMOVE lays one patch on each, listed under the panel.</li>
+<li><strong>About 70 fixes</strong>: editing a whole roll keeps each frame's own balance, Undo keeps its history from frame to frame, dust patches stay on their speck after a crop and in every export, exports come out as you set them, and no more freezes on slow or network disks.</li>
+<li><strong>Good to know</strong>: medals are now on keys 1, 2 and 3; the Scanner face no longer applies Auto White Balance, it shows what its keypad reads.</li>
+</ul>
+]]></description>
+            <enclosure url="https://github.com/5e1y/open-negative-initiative-releases/releases/download/v1.6.0/ONI-windows.zip" length="63265329" type="application/octet-stream" sparkle:os="windows" sparkle:edSignature="UbWNNXn7PHJ6t5JFWUSqZSs+TQq8cgifF4XUGpfiPMBgH+jqwd/pbLoOIUYfRjAuqY14wXrj5qPFiIh6y/JpAg=="/>
+        </item>
+        <item>
             <title>1.5.6</title>
             <pubDate>Fri, 06 Nov 2026 02:43:11 +0100</pubDate>
             <link>https://github.com/5e1y/open-negative-initiative-releases</link>
