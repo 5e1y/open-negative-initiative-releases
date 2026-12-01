@@ -3,6 +3,32 @@
     <channel>
         <title>Open Negative Initiative for Windows</title>
         <item>
+            <title>2.0.0</title>
+            <pubDate>Tue, 01 Dec 2026 19:47:34 +0100</pubDate>
+            <link>https://github.com/5e1y/open-negative-initiative-releases</link>
+            <sparkle:version>11920</sparkle:version>
+            <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+            <description><![CDATA[<p><strong>ONI 2.0: your digital photos on real film, and four gifts to unwrap.</strong></p>
+
+<ul>
+<li><strong>Your digital photos, shot on film</strong>: pick a film and ONI exposes your photo on its virtual negative, written from its maker's data sheet, then develops it with its own curves, grain made of grains and halation, ready for Tone. Digital keeps your photo as its decode holds it; Neutral adds a film's glow with no colour of its own.</li>
+<li><strong>Tone and papers</strong>: the Tone block prints your photo on ONI Default, ONI Shadows or ONI Highlights, on a maker's paper or the Frontier SP-3000, or on none with ONI Flat. Colour compression, Black lift, White lift and Secret Sauce shape the finish.</li>
+<li><strong>Auto White Balance that reads the light</strong>: a colour-constancy model trained on real photographs reads each frame once; choose Original, Neutral, Soft, Warm or Cold.</li>
+<li><strong>Prepare the Roll, rethought</strong>: choose the film in the gallery's sidebar, flat-field included, press PREPARE ROLL and frame the window; the film base is picked in the editor, or skipped.</li>
+<li><strong>Slides, read as they are</strong>: a scanned slide goes through the same chain as your negatives, never inverted, on ONI Flat.</li>
+<li><strong>Your Collection, with The Lens DB</strong>: import your cameras and lenses from The Lens DB, pick your film stock from its sheet, and every export carries them in its metadata.</li>
+<li><strong>WRAPPED 26</strong>: your year on film, one key in the gallery's bar; every card is a story-sized picture, saved in one click.</li>
+<li><strong>Faster</strong>: a photo is decoded as soon as you select it, a 47-megapixel RAW in under a third of a second, and opens on its own preview with no blank frame; the last photo you opened is ready at launch; the gallery scrolls three times as fast.</li>
+<li><strong>HEIC and HEIF</strong>, including the 10-bit .HIF files of Canon and Fujifilm cameras, open as digital photos.</li>
+<li><strong>A livelier interface</strong>: a new typeface built on Zalando Sans, one dark canvas, and motion between screens. The welcome shows it all: open your gifts from Help › What's New.</li>
+<li><strong>Your 1.6 edits keep their look</strong>: each photo moves onto the 2.0 chain and prints on its face's own paper, ONI 1.6, ONI 1.6 Scanner or ONI 1.6 Frontier.</li>
+</ul>
+
+<p><strong>You already paid for your film. You shouldn't have to pay just to look at it.</strong></p>
+]]></description>
+            <enclosure url="https://github.com/5e1y/open-negative-initiative-releases/releases/download/v2.0.0/ONI-windows.zip" length="106302777" type="application/octet-stream" sparkle:os="windows" sparkle:edSignature="iuv0vcU/TUN2Oq4vzg/fcouiglSSQvNUgWvftqmiMeIy1EK1Jck8iEDjeYia8uKgrRMHoIT6yAYD9QSDnfICBA=="/>
+        </item>
+        <item>
             <title>1.6.0</title>
             <pubDate>Sat, 14 Nov 2026 01:59:20 +0100</pubDate>
             <link>https://github.com/5e1y/open-negative-initiative-releases</link>
