@@ -3,6 +3,27 @@
     <channel>
         <title>Open Negative Initiative for Windows</title>
         <item>
+            <title>2.0.2</title>
+            <pubDate>Wed, 02 Dec 2026 18:37:56 +0100</pubDate>
+            <link>https://github.com/5e1y/open-negative-initiative-releases</link>
+            <sparkle:version>11990</sparkle:version>
+            <sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
+            <description><![CDATA[<p><strong>ONI 2.0.2: every Mac starts, every digital white holds.</strong></p>
+
+<ul>
+<li><strong>Starts on slower Macs</strong>: on Macs that take longer to make a window, such as an Intel iMac's Radeon, ONI no longer stops at Building the app.</li>
+<li><strong>A welcome that asks the GPU nothing</strong>: its four gifts are now films, so an older graphics driver can no longer freeze the Mac as the welcome opens.</li>
+<li><strong>Soft by default</strong>: a photo you haven't balanced yet opens on Auto Soft, halfway to grey, instead of Auto Warm. If you chose a balance in Settings, you keep it. A new Change default balance key over the balance's choices opens Settings right where you pick it.</li>
+<li><strong>Digital whites hold</strong>: a digital photo's white is its sensor's, so no film picked later and no shooting exposure clips its lights. Lighting shows it no Auto key.</li>
+<li><strong>Thirteen more cameras in their own colours</strong>: the Fujifilm X-T30 III and GFX 100RF, Panasonic S1R II, S1 II and S1 IIE, Sony A1 II, A7R VI, A7 V and RX1R III, Canon EOS R6 Mark III and R50 V, OM System OM-1 Mark II and OM-5 Mark II read their own colours instead of an older model's.</li>
+<li><strong>Fixes</strong>: a key's legend keeps its size as the key sinks under your hand.</li>
+</ul>
+
+<p><strong>You already paid for your film. You shouldn't have to pay just to look at it.</strong></p>
+]]></description>
+            <enclosure url="https://github.com/5e1y/open-negative-initiative-releases/releases/download/v2.0.2/ONI-windows.zip" length="118964699" type="application/octet-stream" sparkle:os="windows" sparkle:edSignature="GJnOC1c59770DriH40BuFaHCLOoR4F+nv7I5O4/UItlP9RPhKaUh10u7tMtM/98zYEmzLNH3KdR/qw5FgBlcDw=="/>
+        </item>
+        <item>
             <title>2.0.1</title>
             <pubDate>Wed, 02 Dec 2026 10:00:26 +0100</pubDate>
             <link>https://github.com/5e1y/open-negative-initiative-releases</link>
