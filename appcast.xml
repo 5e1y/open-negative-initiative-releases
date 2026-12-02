@@ -3,6 +3,29 @@
     <channel>
         <title>Open Negative Initiative</title>
         <item>
+            <title>2.0.3</title>
+            <pubDate>Wed, 02 Dec 2026 23:00:09 +0100</pubDate>
+            <sparkle:version>11998</sparkle:version>
+            <sparkle:shortVersionString>2.0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description><![CDATA[
+<p><strong>ONI 2.0.3: the newest RAW engine, and a lighter app.</strong></p>
+
+<ul>
+<li><strong>LibRaw's latest code</strong>: every RAW is now read by LibRaw's newest code, with about 35 fixes that keep a damaged file from misreading.</li>
+<li><strong>Newest bodies framed as their makers frame them</strong>: the Sony A1 II, A7 V, A7R VI and RX1R III, Fujifilm X-T30 III and Hasselblad X2D II. The Canon EOS R6 Mark III, R50 V, PowerShot V1 and EOS C50 read their black and white levels where the camera writes them.</li>
+<li><strong>Finer X-Trans detail</strong>: at full definition (export, Details, De-dust), a Fujifilm X-Trans photo is now interpolated from its sensor's own pixels.</li>
+<li><strong>Photos show sooner</strong>: as you step through a roll, the preview that stands in while a photo opens lands about a quarter sooner, and photos read ahead no longer spend memory and every core on pixels nobody sees.</li>
+<li><strong>Smoother sliders with Curves or Levels open</strong>: the window no longer waits on their readings while you drag.</li>
+<li><strong>WRAPPED 26 stays light</strong>: going back to the gallery in December reads again only the photos you changed, not your whole year.</li>
+<li><strong>Fixes</strong>: leaving the editor while the window was resized or moved to another screen could freeze the app for good. Nikon's High Efficiency RAW message now says plainly that ONI reads it as a DNG, which ONI converts for you.</li>
+</ul>
+
+<p><strong>You already paid for your film. You shouldn't have to pay just to look at it.</strong></p>
+]]></description>
+            <enclosure url="https://github.com/5e1y/open-negative-initiative-releases/releases/download/v2.0.3/OpenNegative-2.0.3.zip" length="231851091" type="application/octet-stream" sparkle:edSignature="5iL0Titp2zc+JfbJJmkFRVnfr1LHJ94b3qGDz+Iq0mNXucNi/0TYE0G5FkCkZueF+KyferSqFzclXfDpYgRoCA=="/>
+        </item>
+        <item>
             <title>2.0.2</title>
             <pubDate>Wed, 02 Dec 2026 18:26:25 +0100</pubDate>
             <sparkle:version>11990</sparkle:version>
