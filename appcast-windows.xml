@@ -3,6 +3,27 @@
     <channel>
         <title>Open Negative Initiative for Windows</title>
         <item>
+            <title>2.0.4</title>
+            <pubDate>Mon, 07 Dec 2026 20:08:50 +0100</pubDate>
+            <link>https://github.com/5e1y/open-negative-initiative-releases</link>
+            <sparkle:version>12013</sparkle:version>
+            <sparkle:shortVersionString>2.0.4</sparkle:shortVersionString>
+            <description><![CDATA[<p><strong>ONI 2.0.4: colour negatives read in the camera's own colours.</strong></p>
+
+<ul>
+<li><strong>Neutral greys on every colour negative</strong>: a RAW scan of a colour negative is now read in the sensor's own channels, without the colour matrix made for a scene. On thin or fogged film, that matrix sank the blue under the film base, where no balance could reach it: the blacks turned blue and whole rolls came out yellow.</li>
+<li><strong>Your rolls follow</strong>: the first time you open a photo of a roll prepared earlier, ONI measures the roll again and picks its film base again where you picked it, keeping your own edits. Its colours change once.</li>
+<li><strong>Windows</strong>: on PCs carrying Microsoft's newer shader compiler, often installed with the Windows or Vulkan SDK, some of ONI's shaders were refused and every render ended on "The GPU did not finish its work". They now compile everywhere.</li>
+<li><strong>The manual in its own window</strong>: each help card leads to its section of the manual, opened in a window of ONI's own.</li>
+<li><strong>A steadier window</strong>: opening a photo, the library and every save now run behind your work, the thumbnails draw on their own so no edit waits for them, and quitting asks before losing a photo's settings.</li>
+<li><strong>Export</strong>: the ISO written is the film's speed on a film scan, picked among film speeds.</li>
+</ul>
+
+<p><strong>You already paid for your film. You shouldn't have to pay just to look at it.</strong></p>
+]]></description>
+            <enclosure url="https://github.com/5e1y/open-negative-initiative-releases/releases/download/v2.0.4/ONI-windows.zip" length="119688621" type="application/octet-stream" sparkle:os="windows" sparkle:edSignature="zMO+RFR1bijF5HQW5/V94wHu3UGkJmWWP9wabY2ZgOcpoBnMRsIbAyavLNG4d5EnbxKtVlvUxOv2uha6yVh0AQ=="/>
+        </item>
+        <item>
             <title>2.0.3</title>
             <pubDate>Wed, 02 Dec 2026 22:59:50 +0100</pubDate>
             <link>https://github.com/5e1y/open-negative-initiative-releases</link>
