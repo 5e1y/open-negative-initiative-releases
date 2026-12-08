@@ -3,6 +3,27 @@
     <channel>
         <title>Open Negative Initiative for Windows</title>
         <item>
+            <title>2.0.5</title>
+            <pubDate>Tue, 08 Dec 2026 23:37:08 +0100</pubDate>
+            <link>https://github.com/5e1y/open-negative-initiative-releases</link>
+            <sparkle:version>12033</sparkle:version>
+            <sparkle:shortVersionString>2.0.5</sparkle:shortVersionString>
+            <description><![CDATA[
+<p><strong>ONI 2.0.5: your library in the sidebar, your edits in a history.</strong></p>
+
+<ul>
+<li><strong>Your library</strong>: the sidebar lists your photo folders, not the whole disk. A folder you open joins it, Remove from Library takes one off, and Undo brings it back. The first launch makes it from your favourites, the folder you opened last and the folders ONI converted.</li>
+<li><strong>History</strong>: beside Undo and Redo, History lists the open photo's edits, newest first; press one to go back to it. The pin keeps the photo as it stands as a version, saved with the photo. ⌘-click a second step or version to compare the two.</li>
+<li><strong>Light or Dark</strong>: Settings &gt; General chooses the appearance, Light, Dark or the system's.</li>
+<li><strong>Camera Matrix</strong>: the Roll and Source tabs show whether a RAW is read through its camera's colour matrix. A film scan rests in the camera's own channels, a digital photo on its matrix, and Reset puts each back on its own.</li>
+<li><strong>Folded columns</strong>: the keys that fold the library and the panel stay where you pressed them, a folded column slides out as the pointer nears its side, and the colour space stays centred between the two keys.</li>
+</ul>
+
+<p><strong>You already paid for your film. You shouldn't have to pay just to look at it.</strong></p>
+]]></description>
+            <enclosure url="https://github.com/5e1y/open-negative-initiative-releases/releases/download/v2.0.5/ONI-windows.zip" length="117734750" type="application/octet-stream" sparkle:os="windows" sparkle:edSignature="9Pd2ssHKJoDCfkZ1eymv1XnkKB9OGacwdtUtUYVe/gfjaZWDhWWYCh37+Qxx0VRTTZKyU/Y9+4bHobQ8++ClCA=="/>
+        </item>
+        <item>
             <title>2.0.4</title>
             <pubDate>Mon, 07 Dec 2026 20:08:50 +0100</pubDate>
             <link>https://github.com/5e1y/open-negative-initiative-releases</link>
